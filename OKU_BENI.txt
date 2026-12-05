@@ -1,0 +1,22 @@
+ERCIYES KALEM
+=============
+KULLANIM
+1) Programı açınca pencere listesi gelir: PDF/sunu penceresini seçip "Seçili Pencere"ye basın.
+   (Alan Çiz = istediğiniz dikdörtgen, Tüm Ekran = bütün ekran)
+2) Kaydırma (fare tekerleği / iki parmak) önce kalem tarafından alınıp anında PDF'e iletilir.
+   Tek parmak / kalem = yazı.
+3) Kalem, Silgi, Fare (PDF butonlarına basmak için), 6 renk, Boyut sürgüsü, Temizle.
+4) Beyaz Tahta / Derse Dön: iki ayrı katman, yazılar hafızada kalır.
+
+EXE VE PARDUS DOSYASI NASIL ALINIR (bat/terminal yok)
+1) github.com'da ücretsiz hesap açın, "New repository" ile boş bir depo oluşturun.
+2) Bu klasördeki dosyaları (erciyes_kalem.py ve .github klasörü) depoya yükleyin.
+3) Üstteki "Actions" sekmesi > "Erciyes Kalem Derle" > "Run workflow".
+4) 3-5 dk sonra sayfanın altındaki "Artifacts" bölümünden indirin:
+   - Erciyes-Kalem-Windows  -> "Erciyes Kalem.exe" (çift tıkla çalışır)
+   - Erciyes-Kalem-Pardus   -> tar.gz içinden "erciyes-kalem" (sağ tık > Özellikler >
+     "Program olarak çalıştırmaya izin ver" ile çift tıkla çalışır)
+
+PARDUS NOTLARI
+- X11 oturumu gerekir (ETAP'ta girişte "GNOME on Xorg"). Pencere listesi için: sudo apt install wmctrl
+- XFCE'de Compositing açık olmalı.
